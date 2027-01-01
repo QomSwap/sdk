@@ -1,0 +1,1481 @@
+[
+  {
+    "type": "function",
+    "name": "betaLimits",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "maxValue",
+        "type": "uint256"
+      },
+      {
+        "name": "maxTxs",
+        "type": "uint32"
+      },
+      {
+        "name": "minDeposit",
+        "type": "uint256"
+      },
+      {
+        "name": "active",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "isWarm",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "pokeStatus",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "last",
+        "type": "uint32"
+      },
+      {
+        "name": "age",
+        "type": "uint32"
+      },
+      {
+        "name": "due",
+        "type": "bool"
+      },
+      {
+        "name": "warm",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "pairConfig",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "capBps",
+        "type": "uint16"
+      },
+      {
+        "name": "perSessionDiv",
+        "type": "uint8"
+      },
+      {
+        "name": "ownerShareBps",
+        "type": "uint16"
+      },
+      {
+        "name": "shortBandBps",
+        "type": "uint16"
+      },
+      {
+        "name": "spotBandBps",
+        "type": "uint16"
+      },
+      {
+        "name": "spotBand2HopBps",
+        "type": "uint16"
+      },
+      {
+        "name": "sqrtKClampBps",
+        "type": "uint16"
+      },
+      {
+        "name": "firstPoke",
+        "type": "uint64"
+      },
+      {
+        "name": "listed",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "caps",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address"
+      },
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "pairCap",
+        "type": "uint256"
+      },
+      {
+        "name": "perSession",
+        "type": "uint256"
+      },
+      {
+        "name": "perOwner",
+        "type": "uint256"
+      },
+      {
+        "name": "sessionUsed",
+        "type": "uint256"
+      },
+      {
+        "name": "ownerUsed_",
+        "type": "uint256"
+      },
+      {
+        "name": "globalUsed",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "nextId",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "preview",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      },
+      {
+        "name": "tokenIn",
+        "type": "address"
+      },
+      {
+        "name": "tokenOut",
+        "type": "address"
+      },
+      {
+        "name": "amountIn",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "tuple",
+        "components": [
+          {
+            "name": "rawShort",
+            "type": "uint256"
+          },
+          {
+            "name": "rawLong",
+            "type": "uint256"
+          },
+          {
+            "name": "rawSpot",
+            "type": "uint256"
+          },
+          {
+            "name": "amountOutMin",
+            "type": "uint256"
+          },
+          {
+            "name": "marginal",
+            "type": "uint256"
+          },
+          {
+            "name": "charge",
+            "type": "uint256"
+          },
+          {
+            "name": "pair0",
+            "type": "address"
+          },
+          {
+            "name": "pair1",
+            "type": "address"
+          },
+          {
+            "name": "qomx0",
+            "type": "uint256"
+          },
+          {
+            "name": "qomx1",
+            "type": "uint256"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "marginalPrice",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "tokenIn",
+        "type": "address"
+      },
+      {
+        "name": "tokenOut",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "openSession",
+    "stateMutability": "payable",
+    "inputs": [
+      {
+        "name": "key",
+        "type": "address"
+      },
+      {
+        "name": "expiry",
+        "type": "uint64"
+      },
+      {
+        "name": "maxTxs",
+        "type": "uint32"
+      },
+      {
+        "name": "maxValue",
+        "type": "uint256"
+      },
+      {
+        "name": "maxPerTx",
+        "type": "uint256"
+      },
+      {
+        "name": "withdrawTo",
+        "type": "address"
+      },
+      {
+        "name": "deposits",
+        "type": "tuple[]",
+        "components": [
+          {
+            "name": "token",
+            "type": "address"
+          },
+          {
+            "name": "amount",
+            "type": "uint256"
+          },
+          {
+            "name": "permitDeadline",
+            "type": "uint256"
+          },
+          {
+            "name": "v",
+            "type": "uint8"
+          },
+          {
+            "name": "r",
+            "type": "bytes32"
+          },
+          {
+            "name": "s",
+            "type": "bytes32"
+          }
+        ]
+      },
+      {
+        "name": "bounds",
+        "type": "tuple[]",
+        "components": [
+          {
+            "name": "tokenIn",
+            "type": "address"
+          },
+          {
+            "name": "tokenOut",
+            "type": "address"
+          },
+          {
+            "name": "minOutPerIn",
+            "type": "uint256"
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "swap",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      },
+      {
+        "name": "tokenIn",
+        "type": "address"
+      },
+      {
+        "name": "tokenOut",
+        "type": "address"
+      },
+      {
+        "name": "amountIn",
+        "type": "uint256"
+      },
+      {
+        "name": "deadline",
+        "type": "uint256"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "sessionsOf",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "owner",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256[]"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "sessionOwner",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "sessionOpen",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "isOpen",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "close",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "sweepExpired",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "remainingValue",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "remainingTxs",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint32"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "expiresAt",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint64"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "sessionAccount",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "sessionKey",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "OracleClamped",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "liveSqrtK",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "storedSqrtK",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "sameBlockCarry",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "OracleSeedSkipped",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "sameBlock",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "OracleSameBlockSkipped",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "liveSqrtK",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "keptSqrtK",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "TokenWithdrawnLenient",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "sent",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "received",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "ParamSet",
+    "inputs": [
+      {
+        "name": "key",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "oldValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "newValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "immediate",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "ParamQueued",
+    "inputs": [
+      {
+        "name": "key",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "oldValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "newValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "eta",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "ParamCancelled",
+    "inputs": [
+      {
+        "name": "key",
+        "type": "bytes32",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "PairParamSet",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "key",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "oldValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "newValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "immediate",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "PairParamQueued",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "key",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "oldValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "newValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "eta",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "PairConfigQueued",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "capBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "ownerShareBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "shortBandBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "spotBandBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "spotBand2HopBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "sqrtKClampBps",
+        "type": "uint16",
+        "indexed": false
+      },
+      {
+        "name": "eta",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "BetaActiveSet",
+    "inputs": [
+      {
+        "name": "active",
+        "type": "bool",
+        "indexed": false
+      },
+      {
+        "name": "immediate",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "SessionOpened",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "owner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "sessionKey",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "maxValue",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "maxTxs",
+        "type": "uint32",
+        "indexed": false
+      },
+      {
+        "name": "expiry",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "Swapped",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "tokenIn",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "tokenOut",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "amountIn",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "amountOut",
+        "type": "uint256",
+        "indexed": false
+      },
+      {
+        "name": "qomxValue",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "Closed",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "owner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "qomxReturned",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "Expired",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "owner",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "qomxReturned",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "TokenSkipped",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "uint256",
+        "indexed": true
+      },
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "OracleUpdated",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "timestamp",
+        "type": "uint32",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "PoolQueued",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "eta",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "PoolWhitelisted",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "allowed",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "TokenQueued",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "permitAllowed",
+        "type": "bool",
+        "indexed": false
+      },
+      {
+        "name": "minter",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "bridge",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "eta",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "TokenWhitelisted",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "allowed",
+        "type": "bool",
+        "indexed": false
+      },
+      {
+        "name": "permitAllowed",
+        "type": "bool",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "RestoreQueued",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "eta",
+        "type": "uint64",
+        "indexed": false
+      },
+      {
+        "name": "epoch",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "RestoreExecuted",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "epoch",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "PauseQueued",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "until",
+        "type": "uint64",
+        "indexed": false
+      },
+      {
+        "name": "oldUntil",
+        "type": "uint64",
+        "indexed": false
+      },
+      {
+        "name": "eta",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "QueueExecuted",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "kind",
+        "type": "uint8",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "Revoked",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "tokenOrPair",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "epoch",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "QueueCancelled",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "AdminQueued",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "nextAdmin",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "oldAdmin",
+        "type": "address",
+        "indexed": false
+      },
+      {
+        "name": "eta",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "AdminSet",
+    "inputs": [
+      {
+        "name": "admin",
+        "type": "address",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "PauseUpdated",
+    "inputs": [
+      {
+        "name": "swapsPaused",
+        "type": "bool",
+        "indexed": false
+      },
+      {
+        "name": "until",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "BadRequest",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "NotSessionKey",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "Inactive",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "TargetNotAllowed",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "ValueCap",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "TxCap",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "CallFailed",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "Reentered",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "TxValueCap",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "Paused",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "AllowanceOutstanding",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "StaleOracle",
+    "inputs": [
+      {
+        "name": "shortAge",
+        "type": "uint32"
+      },
+      {
+        "name": "longAge",
+        "type": "uint32"
+      },
+      {
+        "name": "shortMin",
+        "type": "uint32"
+      },
+      {
+        "name": "shortMax",
+        "type": "uint32"
+      },
+      {
+        "name": "longMin",
+        "type": "uint32"
+      },
+      {
+        "name": "longMax",
+        "type": "uint32"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "TokenTransferNoEffect",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "ShortWindow",
+    "inputs": [
+      {
+        "name": "shortOut",
+        "type": "uint256"
+      },
+      {
+        "name": "longOut",
+        "type": "uint256"
+      },
+      {
+        "name": "bandBps",
+        "type": "uint16"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "SpotBand",
+    "inputs": [
+      {
+        "name": "spotOut",
+        "type": "uint256"
+      },
+      {
+        "name": "shortOut",
+        "type": "uint256"
+      },
+      {
+        "name": "bandBps",
+        "type": "uint16"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "OwnerCap",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address"
+      },
+      {
+        "name": "used",
+        "type": "uint256"
+      },
+      {
+        "name": "charge",
+        "type": "uint256"
+      },
+      {
+        "name": "limit",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "DepositBelowMinimum",
+    "inputs": [
+      {
+        "name": "deposited",
+        "type": "uint256"
+      },
+      {
+        "name": "minDeposit",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "BetaLimit",
+    "inputs": [
+      {
+        "name": "maxValue",
+        "type": "uint256"
+      },
+      {
+        "name": "maxTxs",
+        "type": "uint32"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "NothingToWithdraw",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "PairWarmingUp",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address"
+      },
+      {
+        "name": "readyAt",
+        "type": "uint64"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "Bound",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "Timelocked",
+    "inputs": [
+      {
+        "name": "key",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "NotQueued",
+    "inputs": [
+      {
+        "name": "key",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "OracleSeedRejected",
+    "inputs": [
+      {
+        "name": "pair",
+        "type": "address"
+      }
+    ]
+  }
+]

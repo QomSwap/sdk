@@ -1,0 +1,169 @@
+[
+  {
+    "type": "function",
+    "name": "create",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "creator",
+        "type": "address"
+      },
+      {
+        "name": "salt",
+        "type": "bytes32"
+      },
+      {
+        "name": "approverKeyHashes",
+        "type": "bytes32[]"
+      },
+      {
+        "name": "threshold",
+        "type": "uint8"
+      },
+      {
+        "name": "coldAddress",
+        "type": "address"
+      },
+      {
+        "name": "deadlineBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "pubKeys",
+        "type": "bytes[]"
+      },
+      {
+        "name": "sigs",
+        "type": "bytes[]"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "vault",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "predictVault",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "creator",
+        "type": "address"
+      },
+      {
+        "name": "salt",
+        "type": "bytes32"
+      },
+      {
+        "name": "approverKeyHashes",
+        "type": "bytes32[]"
+      },
+      {
+        "name": "threshold",
+        "type": "uint8"
+      },
+      {
+        "name": "coldAddress",
+        "type": "address"
+      },
+      {
+        "name": "deadlineBlock",
+        "type": "uint64"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "vaultCountOfCreator",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "creator",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "getVaultsOfCreatorPage",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "creator",
+        "type": "address"
+      },
+      {
+        "name": "offset",
+        "type": "uint256"
+      },
+      {
+        "name": "limit",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "page",
+        "type": "address[]"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "isVault",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "vault",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "VaultCreated",
+    "inputs": [
+      {
+        "name": "vault",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "creator",
+        "type": "address",
+        "indexed": true
+      },
+      {
+        "name": "threshold",
+        "type": "uint8",
+        "indexed": false
+      },
+      {
+        "name": "approverCount",
+        "type": "uint256",
+        "indexed": false
+      }
+    ]
+  }
+]

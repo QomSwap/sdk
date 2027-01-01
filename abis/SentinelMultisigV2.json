@@ -1,0 +1,397 @@
+[
+  {
+    "type": "function",
+    "name": "approvers",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "bytes32[]"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "threshold",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "uint8"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "nonce",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "proposeNonce",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "proposalEpoch",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "nextProposalId",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "frozen",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "initialized",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "coldAddress",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "factory",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "tiers",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "enabled",
+        "type": "bool"
+      },
+      {
+        "name": "tierThreshold",
+        "type": "uint8"
+      },
+      {
+        "name": "maxPerTx",
+        "type": "uint256"
+      },
+      {
+        "name": "maxPerPeriod",
+        "type": "uint256"
+      },
+      {
+        "name": "periodBlocks",
+        "type": "uint64"
+      },
+      {
+        "name": "windowStartBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "spentInWindow",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "tierTokenCount",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "tierTokenAt",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "tierAllowlist",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "token",
+        "type": "address"
+      },
+      {
+        "name": "recipient",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "getProposal",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "proposalId",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "action",
+        "type": "uint8"
+      },
+      {
+        "name": "payload",
+        "type": "bytes"
+      },
+      {
+        "name": "expiryBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "epoch",
+        "type": "uint256"
+      },
+      {
+        "name": "approvalCount",
+        "type": "uint256"
+      },
+      {
+        "name": "executed",
+        "type": "bool"
+      },
+      {
+        "name": "canceled",
+        "type": "bool"
+      },
+      {
+        "name": "proposer",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "approvalsOf",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "proposalId",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "type": "bytes32[]"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "execute",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "action",
+        "type": "uint8"
+      },
+      {
+        "name": "payload",
+        "type": "bytes"
+      },
+      {
+        "name": "nonce_",
+        "type": "uint256"
+      },
+      {
+        "name": "deadlineBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "keyHashes",
+        "type": "bytes32[]"
+      },
+      {
+        "name": "pubKeys",
+        "type": "bytes[]"
+      },
+      {
+        "name": "sigs",
+        "type": "bytes[]"
+      },
+      {
+        "name": "popPubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "popSig",
+        "type": "bytes"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "propose",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "action",
+        "type": "uint8"
+      },
+      {
+        "name": "payload",
+        "type": "bytes"
+      },
+      {
+        "name": "expiryBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "proposerPubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "proposerSig",
+        "type": "bytes"
+      },
+      {
+        "name": "newPubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "newPopSig",
+        "type": "bytes"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "proposalId",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "approveProposal",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "proposalId",
+        "type": "uint256"
+      },
+      {
+        "name": "pubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "sig",
+        "type": "bytes"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "executeProposal",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "proposalId",
+        "type": "uint256"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "cancelProposal",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "proposalId",
+        "type": "uint256"
+      },
+      {
+        "name": "pubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "sig",
+        "type": "bytes"
+      }
+    ],
+    "outputs": []
+  }
+]

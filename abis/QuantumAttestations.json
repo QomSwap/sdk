@@ -1,0 +1,540 @@
+[
+  {
+    "type": "function",
+    "name": "CHAIN_ID",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "PUBKEY_BYTES",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "SIGNATURE_BYTES",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "MAX_ROTATION_DEPTH",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "VERIFY_PRECOMPILE",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "VAULT_PRECOMPILE",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "QOMX_ALIAS",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "BURN",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "attestFeeWei",
+    "stateMutability": "pure",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "record",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "tuple",
+        "components": [
+          {
+            "name": "statementHash",
+            "type": "bytes32"
+          },
+          {
+            "name": "signerKeyHash",
+            "type": "bytes32"
+          },
+          {
+            "name": "issuedBlock",
+            "type": "uint64"
+          },
+          {
+            "name": "expiryBlock",
+            "type": "uint64"
+          },
+          {
+            "name": "revoked",
+            "type": "bool"
+          },
+          {
+            "name": "binding",
+            "type": "uint8"
+          },
+          {
+            "name": "boundAccount",
+            "type": "address"
+          },
+          {
+            "name": "supersededBy",
+            "type": "bytes32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "verify",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "valid",
+        "type": "bool"
+      },
+      {
+        "name": "status",
+        "type": "uint8"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "verifyCurrentBinding",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "rotatedTo",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "keyHash",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "latestKey",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "keyHash",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "latest",
+        "type": "bytes32"
+      },
+      {
+        "name": "complete",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "rotationNonce",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "keyHash",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint64"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "attest",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "statementHash",
+        "type": "bytes32"
+      },
+      {
+        "name": "expiryBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "nonce",
+        "type": "uint64"
+      },
+      {
+        "name": "binding",
+        "type": "uint8"
+      },
+      {
+        "name": "boundAccount",
+        "type": "address"
+      },
+      {
+        "name": "submitByBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "supersedes",
+        "type": "bytes32"
+      },
+      {
+        "name": "pubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "signature",
+        "type": "bytes"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "revoke",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32"
+      },
+      {
+        "name": "revokeByBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "pubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "signature",
+        "type": "bytes"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "rotateKey",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "oldKeyHash",
+        "type": "bytes32"
+      },
+      {
+        "name": "newKeyHash",
+        "type": "bytes32"
+      },
+      {
+        "name": "rotationNonce_",
+        "type": "uint64"
+      },
+      {
+        "name": "rotateByBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "oldPubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "oldSignature",
+        "type": "bytes"
+      },
+      {
+        "name": "newPubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "newSignature",
+        "type": "bytes"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "event",
+    "name": "Attested",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "signerKeyHash",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "statementHash",
+        "type": "bytes32",
+        "indexed": false
+      },
+      {
+        "name": "expiryBlock",
+        "type": "uint64",
+        "indexed": false
+      },
+      {
+        "name": "binding",
+        "type": "uint8",
+        "indexed": false
+      },
+      {
+        "name": "boundAccount",
+        "type": "address",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "Revoked",
+    "inputs": [
+      {
+        "name": "id",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "signerKeyHash",
+        "type": "bytes32",
+        "indexed": true
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "KeyRotated",
+    "inputs": [
+      {
+        "name": "oldKeyHash",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "newKeyHash",
+        "type": "bytes32",
+        "indexed": true
+      },
+      {
+        "name": "rotationNonce",
+        "type": "uint64",
+        "indexed": false
+      }
+    ]
+  },
+  {
+    "type": "error",
+    "name": "IncorrectFee",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "KeyAlreadyRotated",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "AlreadyRotated",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "RotationDepthExceeded",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "UnknownRecord",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadSupersede",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "SameKey",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "AlreadyExists",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "AlreadyRevoked",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadSignature",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "VaultLinkFailed",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadBinding",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "ExpiredDeadline",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "WrongKey",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "RotationCycle",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadLength",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "ZeroHash",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadExpiry",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "WrongChain",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadNonce",
+    "inputs": []
+  }
+]
