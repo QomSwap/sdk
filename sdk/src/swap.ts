@@ -126,14 +126,22 @@ export async function getQuote(client: PublicClient, amountIn: bigint, path: rea
   return { path: [...path], amounts, amountIn, amountOut };
 }
 
-/** Chooses a direct pair when one exists; otherwise routes through QOMX. */
+async function pairHasLiquidity(client: PublicClient, tokenA: Address, tokenB: Address): Promise<boolean> {
+  const pair = await getPair(client, tokenA, tokenB);
+  if (!pair) return false;
+  const [reserve0, reserve1] = await client.readContract({
+    address: pair, abi: uniswapV2PairAbi, functionName: "getReserves",
+  });
+  return reserve0 > 0n && reserve1 > 0n;
+}
+
+/** Chooses a direct pair with liquidity when one exists; otherwise routes through QOMX. */
 export async function findSwapPath(client: PublicClient, tokenIn: Address, tokenOut: Address): Promise<Address[]> {
   const direct = buildSwapPath(tokenIn, tokenOut);
-  const pair = await getPair(client, tokenIn, tokenOut);
-  if (pair) return direct;
+  if (await pairHasLiquidity(client, tokenIn, tokenOut)) return direct;
   const routed = buildSwapPath(tokenIn, tokenOut, true);
   for (let i = 0; i < routed.length - 1; i++) {
-    if (!(await getPair(client, routed[i]!, routed[i + 1]!))) throw new Error("No QomSwap route found.");
+    if (!(await pairHasLiquidity(client, routed[i]!, routed[i + 1]!))) throw new Error("No QomSwap route found.");
   }
   return routed;
 }
@@ -162,8 +170,8 @@ export function buildSwapTransaction(options: SwapOptions): UnsignedTransaction 
   if (quote.amountIn <= 0n || quote.amountOut <= 0n) throw new Error("Swap amounts must be positive.");
   if (getAddress(recipient) === zeroAddress) throw new Error("Recipient cannot be the zero address.");
   if (deadline <= BigInt(Math.floor(Date.now() / 1000))) throw new Error("Deadline must be in the future.");
-  const minimum = options.minimumReceived ?? applySlippage(quote.amountOut, slippageBps);
-  applySlippage(quote.amountOut, slippageBps);
+  const slippageMinimum = applySlippage(quote.amountOut, slippageBps);
+  const minimum = options.minimumReceived ?? slippageMinimum;
   if (options.supportsFeeOnTransfer && options.minimumReceived === undefined) {
     throw new Error("For tokens with a transfer fee, provide minimumReceived after the transfer fee.");
   }
