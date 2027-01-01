@@ -1,0 +1,82 @@
+{
+  "name": "QomSwap Token List",
+  "timestamp": "2027-01-01T17:55:00Z",
+  "version": {
+    "major": 1,
+    "minor": 0,
+    "patch": 0
+  },
+  "keywords": [
+    "qomswap",
+    "qom",
+    "qomchain",
+    "defi"
+  ],
+  "logoURI": "https://www.qomswap.io/logo.png",
+  "tokens": [
+    {
+      "chainId": 33303,
+      "address": "0xD4949664cD82660AaE99bEdc034a0deA8A0bd517",
+      "name": "QOMX",
+      "symbol": "QOMX",
+      "decimals": 18,
+      "logoURI": "https://www.qomswap.io/tokens/qomx.png"
+    },
+    {
+      "chainId": 33303,
+      "address": "0xB81D73C9F3B25c2807De43CB7B74f087bF1FDce3",
+      "name": "Staked QOMX",
+      "symbol": "stQOMX",
+      "decimals": 18,
+      "logoURI": "https://www.qomswap.io/tokens/stqomx.png"
+    },
+    {
+      "chainId": 33303,
+      "address": "0xd53D9f937537262F78AEC261785D731E9E829138",
+      "name": "Q Stablecoin",
+      "symbol": "Q",
+      "decimals": 6,
+      "logoURI": "https://www.qomswap.io/tokens/q.png"
+    },
+    {
+      "chainId": 33303,
+      "address": "0x167B8EEa92BCC02ccb386647A02F59AfeE8066AC",
+      "name": "Qomswap",
+      "symbol": "QSWAP",
+      "decimals": 18,
+      "logoURI": "https://www.qomswap.io/tokens/qomswap.png"
+    },
+    {
+      "chainId": 33303,
+      "address": "0x239743d34aB142c7873432E012c4845A97B93ff9",
+      "name": "Qubit",
+      "symbol": "QBIT",
+      "decimals": 18,
+      "logoURI": "https://scan.qomx.io/qomx-qbit-256.png?v=1"
+    },
+    {
+      "chainId": 33303,
+      "address": "0x8A58c9d2190ca55328FdDa2658c410E877FC9724",
+      "name": "Shiba Predator",
+      "symbol": "QOM",
+      "decimals": 18,
+      "logoURI": "https://www.qomswap.io/tokens/shiba-predator.jpg"
+    },
+    {
+      "chainId": 33303,
+      "address": "0x54b93C6988cb32a824d4fa9514dD5B07a7Ab8f07",
+      "name": "A Hunters Dream",
+      "symbol": "CAW",
+      "decimals": 18,
+      "logoURI": "https://www.qomswap.io/tokens/caw.png"
+    },
+    {
+      "chainId": 33303,
+      "address": "0x50ff8f468a55E06a2FFe0B8d8e560d60605506b9",
+      "name": "Stratton Surge",
+      "symbol": "STRAT",
+      "decimals": 18,
+      "logoURI": "https://www.qomswap.io/tokens/strat.jpg"
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+[
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "boxId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "box",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "keyHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "payoutAddress",
+            "type": "address"
+          },
+          {
+            "internalType": "uint128",
+            "name": "balance",
+            "type": "uint128"
+          },
+          {
+            "internalType": "uint64",
+            "name": "unlockBlock",
+            "type": "uint64"
+          },
+          {
+            "internalType": "uint64",
+            "name": "actionNonce",
+            "type": "uint64"
+          },
+          {
+            "internalType": "enum ILockbox.Status",
+            "name": "status",
+            "type": "uint8"
+          }
+        ],
+        "internalType": "struct ILockbox.Box",
+        "name": "out",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "type": "function",
+    "name": "boxExists",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "boxId",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "createBox",
+    "stateMutability": "payable",
+    "inputs": [
+      {
+        "name": "pubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "payoutAddress",
+        "type": "address"
+      },
+      {
+        "name": "unlockBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "initialAmount",
+        "type": "uint256"
+      },
+      {
+        "name": "salt",
+        "type": "bytes32"
+      },
+      {
+        "name": "creationSignature",
+        "type": "bytes"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "boxId",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "addQomx",
+    "stateMutability": "payable",
+    "inputs": [
+      {
+        "name": "boxId",
+        "type": "bytes32"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "extendLock",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "boxId",
+        "type": "bytes32"
+      },
+      {
+        "name": "pubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "newUnlockBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "deadlineBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "signature",
+        "type": "bytes"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "unlockAndWithdraw",
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "boxId",
+        "type": "bytes32"
+      },
+      {
+        "name": "pubKey",
+        "type": "bytes"
+      },
+      {
+        "name": "deadlineBlock",
+        "type": "uint64"
+      },
+      {
+        "name": "signature",
+        "type": "bytes"
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadPubKeyLength",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadSignatureLength",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "CreationProofUsed",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "ZeroTopUp",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "UnlockBlockNotInFuture",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "LockTooLong",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "NoSuchBox",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BoxAlreadyPaid",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "StillLocked",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "AlreadyMatured",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "InitialAmountTooSmall",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "InitialAmountMismatch",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "SignatureExpired",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "KeyMismatch",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadSignature",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "NotAnExtension",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BadPayoutAddress",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "PayoutTestFailed",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "PayoutFailed",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "Reentered",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "BalanceOverflow",
+    "inputs": []
+  },
+  {
+    "type": "error",
+    "name": "DirectSendRejected",
+    "inputs": []
+  }
+]

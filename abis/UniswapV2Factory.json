@@ -1,0 +1,87 @@
+[
+  {
+    "type": "function",
+    "name": "allPairs",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "allPairsLength",
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "getPair",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "",
+        "type": "address"
+      },
+      {
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "pairCodeHash",
+    "stateMutability": "pure",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32"
+      }
+    ]
+  },
+  {
+    "name": "PairCreated",
+    "type": "event",
+    "inputs": [
+      {
+        "type": "address",
+        "name": "token0",
+        "indexed": true
+      },
+      {
+        "type": "address",
+        "name": "token1",
+        "indexed": true
+      },
+      {
+        "type": "address",
+        "name": "pair"
+      },
+      {
+        "type": "uint256"
+      }
+    ]
+  }
+]

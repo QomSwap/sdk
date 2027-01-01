@@ -1,0 +1,36 @@
+[
+  {
+    "type": "function",
+    "name": "reverseResolve",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "account",
+        "type": "address"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "resolve",
+    "stateMutability": "view",
+    "inputs": [
+      {
+        "name": "label",
+        "type": "string"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address"
+      }
+    ]
+  }
+]

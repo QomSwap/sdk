@@ -1,0 +1,251 @@
+{
+  "chain": {
+    "name": "QOM Chain",
+    "chainId": 33303,
+    "chainIdHex": "0x8217",
+    "cosmosChainId": "qom_33303-1",
+    "nativeCurrency": {
+      "name": "QOMX",
+      "symbol": "QOMX",
+      "decimals": 18
+    },
+    "rpc": {
+      "primary": "https://evm.qomswap.io",
+      "fallback": "https://rpc.qomx.io",
+      "maxLogsBlocks": 10000
+    },
+    "explorer": "https://scan.qomx.io",
+    "chainlist": "https://chainlist.org/chain/33303"
+  },
+  "dex": {
+    "factoryStartBlock": 106407,
+    "pairInitCodeHash": "0xea9ec5ad6d7263320113bc72e1b0e0cf22c557352f2961b7fd3d5761bc81149c",
+    "swapFeeBps": 30,
+    "baseToken": "0xD4949664cD82660AaE99bEdc034a0deA8A0bd517",
+    "routingNote": "Use the QOMX token directly for token-to-token swaps. The router WETH() function returns a separate, unused wrapper; do not use that wrapper for QomSwap routes."
+  },
+  "contracts": {
+    "factory": {
+      "name": "QomSwap factory",
+      "address": "0x35e759b084d97919138Ac8CbC8182fE68dcf69c3",
+      "explorer": "https://scan.qomx.io/address/0x35e759b084d97919138Ac8CbC8182fE68dcf69c3",
+      "abi": "abis/UniswapV2Factory.json"
+    },
+    "router": {
+      "name": "QomSwap router",
+      "address": "0x6d114d36F04941dCf5dD26445AB975bf7A4f1A34",
+      "explorer": "https://scan.qomx.io/address/0x6d114d36F04941dCf5dD26445AB975bf7A4f1A34",
+      "abi": "abis/UniswapV2Router02.json"
+    },
+    "nameRegistry": {
+      "name": "QOM Name Registry",
+      "address": "0xDD00d301083Dd1C028Dfe2300633a7d3f1C61A8A",
+      "explorer": "https://scan.qomx.io/address/0xDD00d301083Dd1C028Dfe2300633a7d3f1C61A8A",
+      "abi": "abis/QomNameRegistry.json"
+    },
+    "sessionKeys": {
+      "name": "Session Keys (v3)",
+      "address": "0x837e3a403bed036a7D1Aef415cC2a1452426ab14",
+      "explorer": "https://scan.qomx.io/address/0x837e3a403bed036a7D1Aef415cC2a1452426ab14",
+      "abi": "abis/SessionKeys.json"
+    },
+    "lockbox": {
+      "name": "Quantum Lockbox v1",
+      "address": "0x0ac10C61C5Dae53FdFcC627A5Cc60b268C142aE6",
+      "explorer": "https://scan.qomx.io/address/0x0ac10C61C5Dae53FdFcC627A5Cc60b268C142aE6",
+      "abi": "abis/Lockbox.json"
+    },
+    "sentinelMultisigFactory": {
+      "name": "Sentinel Multisig v2 factory",
+      "address": "0xE4acF2d5d114823478fC65D4E63eE512B2646057",
+      "explorer": "https://scan.qomx.io/address/0xE4acF2d5d114823478fC65D4E63eE512B2646057",
+      "abi": "abis/SentinelMultisigV2Factory.json"
+    },
+    "sentinelMultisigImplementation": {
+      "name": "Sentinel Multisig v2 implementation",
+      "address": "0x2a97a0eB230761235C5F861F329ED0e722b3970E",
+      "explorer": "https://scan.qomx.io/address/0x2a97a0eB230761235C5F861F329ED0e722b3970E",
+      "abi": "abis/SentinelMultisigV2.json"
+    },
+    "inheritanceFactory": {
+      "name": "Quantum Inheritance factory",
+      "address": "0x008e27E4eE5B8f661d37170A7C3C54899Cd2B1A0",
+      "explorer": "https://scan.qomx.io/address/0x008e27E4eE5B8f661d37170A7C3C54899Cd2B1A0",
+      "abi": "abis/InheritanceFactory.json"
+    },
+    "inheritanceVaultImplementation": {
+      "name": "Quantum Inheritance implementation",
+      "address": "0xF445204F050Dc06B44C92a9A17DaE7272ce0Ec87",
+      "explorer": "https://scan.qomx.io/address/0xF445204F050Dc06B44C92a9A17DaE7272ce0Ec87",
+      "abi": "abis/InheritanceVault.json"
+    },
+    "attestations": {
+      "name": "Quantum Attestations",
+      "address": "0x132bD376bcccF4448411E48BB9c538F144FA0222",
+      "explorer": "https://scan.qomx.io/address/0x132bD376bcccF4448411E48BB9c538F144FA0222",
+      "abi": "abis/QuantumAttestations.json"
+    },
+    "botWalletFactory": {
+      "name": "Bot Wallet factory",
+      "address": "0xD3dfe82eBE01430972127e96AaaE4853DC41C4B4",
+      "explorer": "https://scan.qomx.io/address/0xD3dfe82eBE01430972127e96AaaE4853DC41C4B4",
+      "abi": "abis/BotWalletFactory.json"
+    },
+    "botWalletImplementation": {
+      "name": "Bot Wallet implementation",
+      "address": "0xAbADcf99FdF2cFc73bf818681F4Cd085E3aB0d83",
+      "explorer": "https://scan.qomx.io/address/0xAbADcf99FdF2cFc73bf818681F4Cd085E3aB0d83",
+      "abi": "abis/BotWallet.json"
+    },
+    "limitOrders": {
+      "name": "Limit Orders",
+      "address": "0x0BA02E0E13E45129375cfFF58df822146A25f11b",
+      "explorer": "https://scan.qomx.io/address/0x0BA02E0E13E45129375cfFF58df822146A25f11b"
+    },
+    "autoBuy": {
+      "name": "Auto-Buy",
+      "address": "0x040f8b5DF9d05cFf15fE9507975aC8fB873B9516",
+      "explorer": "https://scan.qomx.io/address/0x040f8b5DF9d05cFf15fE9507975aC8fB873B9516"
+    },
+    "bondingCurve": {
+      "name": "Quantum Launchpad bonding curve",
+      "address": "0x082c612D31f775D5aD5A66d24Bc7496a6c688861",
+      "explorer": "https://scan.qomx.io/address/0x082c612D31f775D5aD5A66d24Bc7496a6c688861"
+    },
+    "quantumEscrow": {
+      "name": "Quantum Escrow",
+      "address": "0x9015AE3f70172d524e0946878C374E1b9BdE385E",
+      "explorer": "https://scan.qomx.io/address/0x9015AE3f70172d524e0946878C374E1b9BdE385E",
+      "abi": "abis/QuantumEscrow.json"
+    },
+    "otcSwap": {
+      "name": "OTC Swap",
+      "address": "0x8b2Fa74D1dfffE0a332a13FEfd74534eAA6e2181",
+      "explorer": "https://scan.qomx.io/address/0x8b2Fa74D1dfffE0a332a13FEfd74534eAA6e2181",
+      "abi": "abis/QuantumOtcSwap.json"
+    }
+  },
+  "precompiles": {
+    "mlDsa87Verify": {
+      "name": "ML-DSA-87 verifier",
+      "address": "0x0000000000000000000000000000000000000401",
+      "explorer": "https://scan.qomx.io/address/0x0000000000000000000000000000000000000401"
+    },
+    "quantumVault": {
+      "name": "Quantum Vault",
+      "address": "0x0000000000000000000000000000000000000402",
+      "explorer": "https://scan.qomx.io/address/0x0000000000000000000000000000000000000402",
+      "abi": "abis/QuantumVault.json"
+    }
+  },
+  "tokens": {
+    "qomx": {
+      "name": "QOMX",
+      "symbol": "QOMX",
+      "decimals": 18,
+      "address": "0xD4949664cD82660AaE99bEdc034a0deA8A0bd517",
+      "explorer": "https://scan.qomx.io/address/0xD4949664cD82660AaE99bEdc034a0deA8A0bd517",
+      "abi": "abis/ERC20.json"
+    },
+    "stQomx": {
+      "name": "Staked QOMX",
+      "symbol": "stQOMX",
+      "decimals": 18,
+      "address": "0xB81D73C9F3B25c2807De43CB7B74f087bF1FDce3",
+      "explorer": "https://scan.qomx.io/address/0xB81D73C9F3B25c2807De43CB7B74f087bF1FDce3",
+      "abi": "abis/StQOMX.json"
+    },
+    "q": {
+      "name": "Q Stablecoin",
+      "symbol": "Q",
+      "decimals": 6,
+      "address": "0xd53D9f937537262F78AEC261785D731E9E829138",
+      "explorer": "https://scan.qomx.io/address/0xd53D9f937537262F78AEC261785D731E9E829138",
+      "abi": "abis/ERC20.json"
+    },
+    "qswap": {
+      "name": "Qomswap",
+      "symbol": "QSWAP",
+      "decimals": 18,
+      "address": "0x167B8EEa92BCC02ccb386647A02F59AfeE8066AC",
+      "explorer": "https://scan.qomx.io/address/0x167B8EEa92BCC02ccb386647A02F59AfeE8066AC",
+      "abi": "abis/ERC20.json"
+    },
+    "qbit": {
+      "name": "Qubit",
+      "symbol": "QBIT",
+      "decimals": 18,
+      "address": "0x239743d34aB142c7873432E012c4845A97B93ff9",
+      "explorer": "https://scan.qomx.io/address/0x239743d34aB142c7873432E012c4845A97B93ff9",
+      "abi": "abis/ERC20.json"
+    },
+    "shibaPredator": {
+      "name": "Shiba Predator",
+      "symbol": "QOM",
+      "decimals": 18,
+      "address": "0x8A58c9d2190ca55328FdDa2658c410E877FC9724",
+      "explorer": "https://scan.qomx.io/address/0x8A58c9d2190ca55328FdDa2658c410E877FC9724",
+      "abi": "abis/ERC20.json"
+    },
+    "caw": {
+      "name": "A Hunters Dream",
+      "symbol": "CAW",
+      "decimals": 18,
+      "address": "0x54b93C6988cb32a824d4fa9514dD5B07a7Ab8f07",
+      "explorer": "https://scan.qomx.io/address/0x54b93C6988cb32a824d4fa9514dD5B07a7Ab8f07",
+      "abi": "abis/ERC20.json"
+    },
+    "strat": {
+      "name": "Stratton Surge",
+      "symbol": "STRAT",
+      "decimals": 18,
+      "address": "0x50ff8f468a55E06a2FFe0B8d8e560d60605506b9",
+      "explorer": "https://scan.qomx.io/address/0x50ff8f468a55E06a2FFe0B8d8e560d60605506b9",
+      "abi": "abis/ERC20.json"
+    }
+  },
+  "pairs": {
+    "qomxQ": {
+      "name": "QOMX / Q",
+      "address": "0x53578385cAb6BA7563F8BB493C1D4bfB63b5bc7B",
+      "explorer": "https://scan.qomx.io/address/0x53578385cAb6BA7563F8BB493C1D4bfB63b5bc7B",
+      "abi": "abis/UniswapV2Pair.json"
+    },
+    "qswapQomx": {
+      "name": "QSWAP / QOMX",
+      "address": "0x675Da1Ee22E309F0541f89fDC975618B9149BaAC",
+      "explorer": "https://scan.qomx.io/address/0x675Da1Ee22E309F0541f89fDC975618B9149BaAC",
+      "abi": "abis/UniswapV2Pair.json"
+    },
+    "stQomxQomx": {
+      "name": "stQOMX / QOMX",
+      "address": "0x0ab58DF7533bE9f132525043c061a9022aC2c683",
+      "explorer": "https://scan.qomx.io/address/0x0ab58DF7533bE9f132525043c061a9022aC2c683",
+      "abi": "abis/UniswapV2Pair.json"
+    },
+    "qbitQomx": {
+      "name": "QBIT / QOMX",
+      "address": "0x46E717Ab6bcc64f5cA2f78cFA6cbef249E2F8B9F",
+      "explorer": "https://scan.qomx.io/address/0x46E717Ab6bcc64f5cA2f78cFA6cbef249E2F8B9F",
+      "abi": "abis/UniswapV2Pair.json"
+    },
+    "cawQomx": {
+      "name": "CAW / QOMX",
+      "address": "0x8ad72acedA0033aa333DCaCB30Def2aeCFa98DF2",
+      "explorer": "https://scan.qomx.io/address/0x8ad72acedA0033aa333DCaCB30Def2aeCFa98DF2",
+      "abi": "abis/UniswapV2Pair.json"
+    },
+    "stratQomx": {
+      "name": "STRAT / QOMX",
+      "address": "0x54Cb1d3b9Bb885Dc0E10d3ca2969DCae48747251",
+      "explorer": "https://scan.qomx.io/address/0x54Cb1d3b9Bb885Dc0E10d3ca2969DCae48747251",
+      "abi": "abis/UniswapV2Pair.json"
+    },
+    "shibaPredatorQomx": {
+      "name": "Shiba Predator / QOMX",
+      "address": "0xf68B69CC0dc228114e5D58c031ccEE886059B86e",
+      "explorer": "https://scan.qomx.io/address/0xf68B69CC0dc228114e5D58c031ccEE886059B86e",
+      "abi": "abis/UniswapV2Pair.json"
+    }
+  }
+}
