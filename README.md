@@ -101,10 +101,10 @@ Shiba Predator reports the on-chain symbol `QOM`. QomSwap displays it as **Shiba
 
 [tokenlist/qomswap.tokenlist.json](tokenlist/qomswap.tokenlist.json) follows the [Uniswap Token Lists](https://github.com/Uniswap/token-lists) schema. Every entry uses `chainId: 33303`, an EIP-55 checksummed address, on-chain token metadata, and an HTTPS logo.
 
-After this repository is added to GitHub, the token list URL has the following form:
+The token list URL is:
 
 ```text
-https://raw.githubusercontent.com/<organization>/<repository>/main/tokenlist/qomswap.tokenlist.json
+https://raw.githubusercontent.com/QomSwap/sdk/main/tokenlist/qomswap.tokenlist.json
 ```
 
 Use the raw file URL, because wallets and indexers need JSON rather than the GitHub file page. The same file can also be served from any HTTPS host.
